@@ -1,0 +1,25 @@
+{
+  "category_classes": [
+    "Companionship",
+    "Emergency",
+    "Grocery",
+    "Home Repair",
+    "Medical",
+    "Technology Help",
+    "Transportation"
+  ],
+  "priority_classes": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "n_train_samples": 110,
+  "vectorizer_config": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 8000,
+    "sublinear_tf": true
+  }
+}
